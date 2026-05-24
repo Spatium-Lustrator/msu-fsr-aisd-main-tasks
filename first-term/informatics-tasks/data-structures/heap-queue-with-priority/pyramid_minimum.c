@@ -2,9 +2,11 @@
 #include <stdlib.h>
 
 typedef struct Heap {
+    
     int *array;
     int size;
     int capacity;
+    
 } Heap;
 
 Heap *create_heap(int capacity) {
