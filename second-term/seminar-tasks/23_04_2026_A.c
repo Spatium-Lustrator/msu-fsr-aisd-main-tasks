@@ -13,6 +13,7 @@ typedef enum commands {
 typedef struct bor_vertex {
 
     struct bor_vertex **next_vertexes;
+    struct bor_vertex *suffix_link;
 
     int is_final_to_smth;
 
@@ -49,6 +50,7 @@ bor_vertex* create_vertex(int is_final) {
 
     new = (bor_vertex*) malloc(sizeof(bor_vertex));
     new->next_vertexes = (bor_vertex**) calloc(COUNT_OF_SYMBOLS, sizeof(bor_vertex*));
+    new->suffix_link = NULL;
     new->is_final_to_smth = is_final;
 
     return new;
@@ -146,30 +148,18 @@ int delete_from_bor_outer(bor_vertex *root, char *string) {
     return 1;
 }
 
-int show_all_prefixes(bor_vertex *vertex, char *current_string) {
-    
-    char *tmp;
+void fill_suffix_links_in_bor(bor_vertex *root) {
 
-    int error_code = 1;
-    int i=0;
+    int i;
 
-    tmp = (char*) calloc(strlen(current_string)+2, sizeof(char));
-
+    root->suffix_link = root;
+        
     for (i=0; i<COUNT_OF_SYMBOLS; i++) {
-        if (vertex->next_vertexes[i] != NULL) {
-
-            strcpy(tmp, current_string);
-            tmp[strlen(current_string)] = char_by_index(i);
-            tmp[strlen(current_string)+1] = '\0';
-            printf("%s ", tmp);
-
-            show_all_prefixes(vertex->next_vertexes[i], tmp);
+        if (root->next_vertexes[i] != NULL) {
+            root->next_vertexes[i]->suffix_link = root;
         }
     }
 
-    free(tmp);
-
-    return error_code;
 
 }
 
@@ -200,7 +190,6 @@ int main(void) {
 
     root = create_vertex(NOT_FINAL);
 
-    
     scanf("%d", &count_of_words_dictionary);
     
     for (i=0; i<count_of_words_dictionary; i++) {
@@ -211,6 +200,12 @@ int main(void) {
     }
     
     // TODO: Appropriate bor and finding in text; 
+    // Add suffix links (after adding to the bor)
+    // root - to himself
+    // root childs - to the roots
+    // all store in qeueueeueu 
+    // pull from queue -> if there is no going => go up while not root or not 
+
 
     free_bor(root);
 
