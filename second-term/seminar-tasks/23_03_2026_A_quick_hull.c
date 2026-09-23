@@ -60,13 +60,40 @@ double point_and_line_distance(point *first_line_point, point *second_line_point
 
 }
 
+point** find_needed_indexes(point **current_good_points, point *first_point, point *second_point, int current_count_of_good_points, int *new_count_output) {
+
+    point **new_good_points;
+
+    int new_count = 0;
+    int i;
+
+    new_good_points = (point**) calloc(current_count_of_good_points, sizeof(point*));
+
+    for (i=0; i<current_count_of_good_points; i++) {
+        if (rotation_predicate(first_point, second_point, current_good_points[i]) == -1) {
+            new_good_points[new_count] = current_good_points[i];
+            new_count++;
+        }
+    }
+
+    new_good_points = (point**) realloc(new_good_points, new_count);
+    (*new_count_output) = new_count;
+
+    return new_good_points;
+
+}
+
 void quick_hull(stack_node **hull, point **points, point *first_line_point, point *second_line_point, int count_of_points) {
 
     double max_distance = 0.0;
     double current_distance;
 
+    int current_count_good_points;
     int index = -1;
     int i;
+
+    point **good_points;
+
 
     for (i=0; i<count_of_points; i++) {
 
@@ -81,9 +108,13 @@ void quick_hull(stack_node **hull, point **points, point *first_line_point, poin
 
     if (index >= 0) {
 
-        quick_hull(hull, points, points[index], second_line_point, count_of_points);
+        good_points = find_needed_indexes(points, points[index], second_line_point, count_of_points, &current_count_good_points);
+        quick_hull(hull, good_points, points[index], second_line_point, current_count_good_points);
+
         push(hull, points[index]);
-        quick_hull(hull, points, first_line_point, points[index], count_of_points);
+
+        good_points = find_needed_indexes(points, first_line_point, points[index], count_of_points, &current_count_good_points);
+        quick_hull(hull, good_points, first_line_point, points[index], current_count_good_points);
 
 
     }
@@ -96,7 +127,12 @@ stack_node* quick_hull_outer(point **points, int count_of_points) {
     stack_node *hull = NULL;
 
     int right_bottom_index, left_top_index;
+    int current_good_points_count;
     int i;
+
+    point **good_points;
+
+
 
     if (count_of_points < 3) {
         push(&hull, points[0]);
@@ -116,10 +152,12 @@ stack_node* quick_hull_outer(point **points, int count_of_points) {
 
     }
 
-    quick_hull(&hull, points, points[left_top_index], points[right_bottom_index], count_of_points);
+    good_points = find_needed_indexes(points, points[left_top_index], points[right_bottom_index], count_of_points, &current_good_points_count);
+    quick_hull(&hull, good_points, points[left_top_index], points[right_bottom_index], current_good_points_count);
     push(&hull, points[left_top_index]);
     
-    quick_hull(&hull, points, points[right_bottom_index], points[left_top_index], count_of_points);
+    good_points = find_needed_indexes(points, points[right_bottom_index], points[left_top_index], count_of_points, &current_good_points_count);
+    quick_hull(&hull, good_points, points[right_bottom_index], points[left_top_index], current_good_points_count);
     push(&hull, points[right_bottom_index]);
 
     return hull;
@@ -220,7 +258,6 @@ int main(void) {
 
     for (i=0; i<count_of_points; i++) {
         scanf("%lf %lf", &current_x, &current_y);
-
         points[i] = (point*) malloc(sizeof(point));
         points[i]->x = current_x;
         points[i]->y = current_y;        
