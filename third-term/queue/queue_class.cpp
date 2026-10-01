@@ -2,11 +2,11 @@
 #include <stdio.h>
 #include <fstream>
 
-enum Errors {OK, OUT_OF_BOUNDS, EMPTY, NOT_EMPTY};
+enum Errors {OK, OUT_OF_BOUNDS, EMPTY, NOT_EMPTY, INVALID_ARGUMENT};
 
-enum Commands {PUSH, POP, SHOW};
+enum Commands {PUSH, POP, SHOW, IS_EMPTY};
 
-enum InitStart {INIT_START};
+enum WeekDays {Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday};
 
 using namespace std;
 
@@ -15,17 +15,18 @@ class Queue {
     private:
         int size;
         int capacity;
-        int *array;
+        WeekDays *array;
         int start;
+        
 
-    public:
+    public:  
 
         void init(int capacity_init=42) {
 
             size = 0;
-            start = INIT_START;
+            start = 0;
             capacity = capacity_init;
-            array = new int[capacity_init];
+            array = new WeekDays[capacity_init];
 
         }
 
@@ -39,18 +40,26 @@ class Queue {
         int is_queue_empty(int &output) {
             
 
-            if (size == 0) output = EMPTY;
+            if (size == 0) {
+                output = EMPTY;
 
-            if (size < 0) output = OUT_OF_BOUNDS;
+            } else if (size < 0) {
 
-            if (size > 0) output = NOT_EMPTY;
+                output = OUT_OF_BOUNDS;
+                return OUT_OF_BOUNDS;
+                
+            } else if (size > 0) {
+
+                output = NOT_EMPTY;
+
+            }
 
             return OK;
                     
         }
 
 
-        int push(int value=42) {
+        int push(WeekDays value=Monday) {
 
             if (size >= capacity) return OUT_OF_BOUNDS;
 
@@ -61,7 +70,7 @@ class Queue {
 
         }
 
-        int pop(int &output) {
+        int pop(WeekDays &output) {
 
             int is_empty_result;
 
@@ -101,13 +110,16 @@ class Queue {
 
 int main(int argc, char** argv) {
     
-    int command, argument;
-    int res, err; 
+    int command, init_arg;
+    int err, output; 
     int capacity;
+
+    WeekDays argument;
+    WeekDays res;
 
     Queue q;
 
-    ifstream inFile("tests/inputs/1.txt");
+    ifstream inFile("tests/inputs/5.txt");
 
     if(!inFile.is_open()) cerr << "Pupupupu";
 
@@ -119,8 +131,13 @@ int main(int argc, char** argv) {
 
         switch (command) {
             case PUSH:
-                inFile >> argument;
-                err = q.push(argument);
+                inFile >> init_arg;
+                argument = static_cast<WeekDays> (init_arg);
+                if (argument < 7 && argument >= 0) {
+                    err = q.push(argument);
+                } else {
+                    err = INVALID_ARGUMENT;
+                }
                 if (err != OK) printf("-1\n");
                 break;
 
@@ -137,6 +154,11 @@ int main(int argc, char** argv) {
                 err = q.show();
                 if (err == EMPTY) printf("-1\n");
                 break;
+
+            case IS_EMPTY:
+                err = q.is_queue_empty(output);
+                cout << output << endl;
+                break;
             
             default:
                 break;
@@ -145,3 +167,4 @@ int main(int argc, char** argv) {
 
     return 0;
 }
+

@@ -1,0 +1,643 @@
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Sunday
+-1
+Friday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Thursday
+Thursday
+-1
+-1
+-1
+| Wednesday
+Wednesday
+-1
+-1
+-1
+-1
+Thursday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Thursday Wednesday Monday Sunday
+Thursday
+Wednesday
+Monday
+| Sunday Friday Friday Sunday Thursday
+Sunday
+-1
+| Friday Friday Sunday Thursday Saturday
+| Friday Friday Sunday Thursday Saturday
+Friday
+Friday
+Sunday
+-1
+Thursday
+Saturday
+| Friday
+Friday
+-1
+Saturday
+-1
+-1
+| Sunday
+-1
+-1
+Sunday
+-1
+-1
+-1
+-1
+| Saturday
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Sunday
+Tuesday
+| Monday Tuesday
+-1
+| Monday Tuesday Saturday Saturday
+| Monday Tuesday Saturday Saturday
+Monday
+| Tuesday Saturday Saturday
+| Tuesday Saturday Saturday Monday
+| Tuesday Saturday Saturday Monday
+Tuesday
+-1
+| Saturday Saturday Monday
+-1
+| Saturday Saturday Monday
+Saturday
+| Saturday Monday
+-1
+| Saturday Monday
+| Saturday Monday
+| Saturday Monday
+Saturday
+| Monday
+Monday
+Tuesday
+-1
+-1
+-1
+-1
+-1
+-1
+Monday
+-1
+-1
+-1
+-1
+-1
+-1
+Monday
+Wednesday
+-1
+-1
+-1
+-1
+-1
+| Sunday
+| Sunday
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Saturday
+Saturday
+-1
+Wednesday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Tuesday Sunday
+Tuesday
+| Sunday
+Sunday
+-1
+Wednesday
+Saturday
+| Friday
+Friday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Saturday
+-1
+-1
+-1
+| Saturday
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+| Wednesday
+-1
+| Wednesday Monday Wednesday Thursday
+| Wednesday Monday Wednesday Thursday
+-1
+| Wednesday Monday Wednesday Thursday
+| Wednesday Monday Wednesday Thursday
+Wednesday
+-1
+Monday
+| Wednesday Thursday
+| Wednesday Thursday Monday Wednesday
+-1
+Wednesday
+Thursday
+-1
+-1
+Monday
+Wednesday
+Thursday
+-1
+| Tuesday
+| Tuesday
+Tuesday
+-1
+-1
+-1
+| Monday
+Monday
+-1
+-1
+-1
+| Wednesday
+| Wednesday
+-1
+| Wednesday
+Wednesday
+-1
+-1
+-1
+| Friday
+-1
+Friday
+-1
+Friday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Friday
+-1
+| Friday
+-1
+-1
+| Friday
+Friday
+-1
+-1
+-1
+| Sunday
+-1
+-1
+Sunday
+-1
+-1
+| Tuesday Thursday
+-1
+| Tuesday Thursday Sunday
+Tuesday
+-1
+Thursday
+-1
+| Sunday Friday
+Sunday
+| Friday
+| Friday Monday
+| Friday Monday
+Friday
+-1
+| Monday
+| Monday
+| Monday
+| Monday
+| Monday
+| Monday
+-1
+Monday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Friday
+-1
+| Friday
+Friday
+-1
+-1
+-1
+-1
+-1
+| Friday
+-1
+| Friday Tuesday
+Friday
+-1
+Tuesday
+Monday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Tuesday
+| Tuesday
+Tuesday
+-1
+-1
+-1
+-1
+-1
+-1
+Friday
+-1
+Thursday
+-1
+| Monday
+-1
+Monday
+-1
+-1
+| Sunday
+| Sunday Tuesday
+Sunday
+| Tuesday Tuesday
+-1
+| Tuesday Tuesday
+-1
+-1
+| Tuesday Tuesday
+| Tuesday Tuesday
+-1
+Tuesday
+Tuesday
+-1
+-1
+-1
+-1
+| Thursday
+-1
+-1
+-1
+Thursday
+-1
+Saturday
+| Wednesday Thursday
+-1
+-1
+| Wednesday Thursday Wednesday
+Wednesday
+Thursday
+-1
+Wednesday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Monday
+-1
+| Monday Friday
+| Monday Friday
+Monday
+| Friday
+Friday
+-1
+-1
+Friday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Saturday
+Saturday
+-1
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+| Friday Saturday
+-1
+-1
+| Friday Saturday
+Friday
+-1
+-1
+-1
+-1
+| Saturday
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Monday
+Monday
+-1
+| Wednesday
+| Wednesday
+| Wednesday
+Wednesday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Tuesday
+| Tuesday
+Tuesday
+-1
+| Saturday Wednesday
+| Saturday Wednesday
+-1
+| Saturday Wednesday
+Saturday
+| Wednesday
+| Wednesday
+Wednesday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Tuesday
+Tuesday
+-1
+-1
+-1
+-1
+Friday
+| Monday Friday
+| Monday Friday
+Monday
+| Friday
+-1
+-1
+-1
+| Friday
+Friday
+-1
+| Sunday
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Friday
+-1
+-1
+-1
+-1
+Friday
+-1
+-1
+| Thursday Saturday
+| Thursday Saturday
+Thursday
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Wednesday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Sunday
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+| Saturday
+Saturday
+Saturday
+Sunday
+-1
+-1
+-1
+-1
+-1
+-1
+| Saturday
+| Saturday
+| Saturday
+Saturday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+| Sunday
+Sunday
+-1
+-1
+| Sunday
+| Sunday
+Sunday
+-1
+-1
+-1
+-1
+| Thursday
+Thursday
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+-1
+Monday
+| Tuesday
+| Tuesday Tuesday Friday
+Tuesday
+| Tuesday Friday Tuesday
+Tuesday
+| Friday Tuesday
+-1
