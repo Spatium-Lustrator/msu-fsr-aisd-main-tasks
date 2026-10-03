@@ -6,8 +6,8 @@ capacity = randint(3, 99)
 
 q = Queue(maxsize=capacity)
 
-input_file = open("/home/toma/msu-fsr-aisd-main-tasks/third-term/queue/tests/inputs/6.txt", "w")
-output_file = open("/home/toma/msu-fsr-aisd-main-tasks/third-term/queue/tests/outputs/6.txt", "w")
+input_file = open("/home/toma/msu-fsr-aisd-main-tasks/third-term/queue/tests/inputs/7.txt", "w")
+output_file = open("/home/toma/msu-fsr-aisd-main-tasks/third-term/queue/tests/outputs/7.txt", "w")
 
 input_file.write(f"{capacity}\n")
 
