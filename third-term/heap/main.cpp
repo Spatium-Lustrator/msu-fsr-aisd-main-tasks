@@ -14,7 +14,7 @@ int main(int argc, char** argv) {
 
     string test_number = argv[1];
     string file_name_begin = "/home/toma/msu-fsr-aisd-main-tasks/third-term/heap/tests/";
-    string file_name_inputs = "inputs/", file_name_outputs = "outputs/";
+    string file_name_inputs = "inputs/", file_name_outputs = "outputs-program/";
     string file_extension = ".txt";
 
     ifstream inFile(file_name_begin + file_name_inputs + test_number + file_extension);
@@ -25,16 +25,16 @@ int main(int argc, char** argv) {
     Heap<int> heap(max_size);
 
     while (inFile >> command) {
-
+        
         switch (command) {
             
             case INSERT:
+            
+            inFile >> value;
+            
+            result = heap.insert(value);
 
-                inFile >> value;
-
-                result = heap.insert(value);
-
-                if (result != 0) outFile << "-1\n";
+                if (result != 0) outFile << "-1" << endl;
 
                 break;
 
@@ -42,12 +42,12 @@ int main(int argc, char** argv) {
 
                 result = heap.extract();
 
-                outFile << (result) ? result: -1;
+                outFile << ((result) ? result: -1) << endl;
 
                 break;
 
             case SHOW:
-                outFile << heap;
+                outFile << heap << endl;
                 
                 break;
 
