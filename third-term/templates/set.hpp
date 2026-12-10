@@ -244,7 +244,7 @@ public:
         return *this;
     }
 
-    CustomIterator& operator--() {
+    const CustomIterator& operator--() {
         
         if (pointer_to_node != nullptr) {
 

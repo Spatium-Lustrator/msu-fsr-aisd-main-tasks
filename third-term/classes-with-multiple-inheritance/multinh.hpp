@@ -10,6 +10,7 @@ public:
 
     Humanoid();
 
+    // virtual ~Humanoid() = default;
     ~Humanoid();
 
     void get_older();
@@ -59,6 +60,7 @@ public:
 
     Droid();
 
+    // virtual ~Droid() = default;
     ~Droid();
 
     void sign_in_official_imperial_register();
@@ -99,6 +101,7 @@ public:
 
     WeaponUserUnit(int damage, int max_number_of_shots);
 
+    // virtual ~WeaponUserUnit() = default;
     ~WeaponUserUnit();
 
     virtual void deal_damage() = 0;
