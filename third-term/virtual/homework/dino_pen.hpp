@@ -12,7 +12,7 @@ public:
 
     DinoPen();
 
-    ~DinoPen();
+    virtual ~DinoPen() = default;
 
     void update_count_of_dinos(int count_to_update);
 
@@ -34,11 +34,12 @@ public:
 
     HarmlessDinoPen();
 
-    ~HarmlessDinoPen();
+    ~HarmlessDinoPen() override;
 
     void open_pen_for_visiting();
 
     void close_pen_for_visiting();
+
 
 };
 
@@ -52,7 +53,7 @@ public:
 
     HarmfulDinoPen();
 
-    ~HarmfulDinoPen();
+    ~HarmfulDinoPen() override;
 
     bool get_fence_status();
     

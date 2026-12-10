@@ -20,9 +20,26 @@ int main(int argc, char** argv) {
     ifstream inFile(file_name_begin + file_name_inputs + test_number + file_extension);
     ofstream outFile(file_name_begin + file_name_outputs + test_number + file_extension);
 
+    // Complex c1(4.2, 4.2);
+    // Complex c2(7.3, 7.3);
+    // Complex c3(7.4, 6.7);
+
     inFile >> max_size;
 
     Heap<int> heap(max_size);
+    // Heap<Complex> heap_complex(max_size);
+
+    // heap.insert(42);
+    // heap.insert(73);
+    // heap.insert(67);
+    // heap.insert(72);
+
+    // heap_complex.insert(c1);
+    // heap_complex.insert(c2);
+    // heap_complex.insert(c3);
+
+    // cout << heap << endl;
+    // cout << heap_complex << endl;
 
     while (inFile >> command) {
         

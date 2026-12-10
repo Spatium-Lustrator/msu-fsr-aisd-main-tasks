@@ -14,13 +14,13 @@ public:
 
     void get_older();
 
-    virtual void come_to_the_world();
+    virtual void come_to_the_world() = 0;
 
-    virtual void leave_the_world();
+    virtual void leave_the_world() = 0;
 
 };
 
-class Diplomat: Humanoid {
+class Diplomat: public Humanoid {
     
 private:
     
@@ -65,12 +65,12 @@ public:
 
     void sign_out_of_official_imperial_register();
 
-    virtual void do_preprogrammed_job();
+    virtual void do_preprogrammed_job() = 0;
 
 };
 
 
-class ProtocolDroid:  Diplomat, Droid {
+class ProtocolDroid:  public Diplomat, public Droid {
 
 private:
 
@@ -101,7 +101,7 @@ public:
 
     ~WeaponUserUnit();
 
-    virtual void deal_damage();
+    virtual void deal_damage() = 0;
 
     void reload();
 
@@ -109,7 +109,7 @@ public:
 
 };
 
-class BattleDroid: Humanoid, Droid, WeaponUserUnit {
+class BattleDroid: public Humanoid, public Droid, WeaponUserUnit {
 
 private:
     

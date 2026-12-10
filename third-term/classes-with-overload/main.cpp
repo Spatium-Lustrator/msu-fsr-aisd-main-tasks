@@ -8,7 +8,7 @@ void f(ostream &cout, int s) {
 
 void f(ostream &cout, double s) {
     cout << "double";
-}
+} // приоритет 3
 
 
 int main() {
